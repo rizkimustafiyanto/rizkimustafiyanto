@@ -226,3 +226,10 @@ If you find my work useful and would like to support my development journey:
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=rizkimustafiyanto&label=Profile%20Views&color=7aa2f7&style=for-the-badge"
+    alt="Profile Views"
+  />
+</p>
